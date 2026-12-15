@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dani Guilhermino Confeitaria · Americana</title>
+<meta name="description" content="Bolos, panetones e presentes da Dani Guilhermino, na Chácara Girassol, em Americana. Encomendas pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@200;300;400;600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--tinta:#1c1a18;--tinta2:#2a2724;--gesso:#e8e5e0;--gesso2:#f4f2ee;--pinus:#d9c3a0;--bordo:#7b2431;--linha:rgba(28,26,24,.16);
+ --serif:'Kalnia',Georgia,serif;--sans:'Golos Text',system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--gesso);color:var(--tinta);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.cap{font:500 .72rem/1.2 var(--sans);letter-spacing:.22em;text-transform:uppercase}
+.wm{font:500 .78rem/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;text-decoration:none}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad);background:rgba(232,229,224,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--linha)}
+header nav{display:flex;gap:28px;align-items:center}
+header nav a{text-decoration:none}
+header nav a.sec{opacity:.7}
+header nav a.sec:hover{opacity:1}
+.btn{display:inline-block;background:var(--tinta);color:var(--gesso2);text-decoration:none;font:500 .78rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;padding:15px 22px;transition:background .25s}
+.btn:hover{background:var(--bordo)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;height:clamp(620px,calc(100svh - 64px),960px);border-bottom:1px solid var(--linha)}
+.hero-txt{padding:clamp(40px,7vw,96px) var(--pad);display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.empilha{font-family:var(--serif);font-weight:300;font-size:clamp(3.2rem,6.6vw,7rem);line-height:.86;letter-spacing:-.035em}
+.empilha span{display:block}
+.empilha .l2{padding-left:.9em;margin-top:-.06em}
+.empilha .l3,.empilha .l4{padding-left:.35em;margin-top:-.06em;font-weight:600;color:var(--bordo)}
+.empilha .l4{padding-left:1.2em}
+.hero-txt p{max-width:30ch;font-size:1.08rem}
+.hero-ft{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.hero-img{position:relative;overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:88% 50%}
+.selo{position:absolute;left:28px;bottom:28px;background:var(--gesso2);padding:16px 20px 14px;border-top:10px solid #d9d4cc;max-width:260px}
+.selo b{display:block;font:400 1.25rem/1.15 var(--serif)}
+.selo small{display:block;margin-top:6px;opacity:.7;font-size:.82rem}
+
+/* seções */
+section{padding:clamp(72px,10vw,140px) var(--pad)}
+.cab{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.cab h2{font:300 clamp(2.6rem,6vw,5.4rem)/.9 var(--serif);letter-spacing:-.03em}
+.cab h2 em{font-style:normal;font-weight:600;color:var(--bordo)}
+.cab p{max-width:40ch;justify-self:end}
+
+/* a mesa: vitrine com plaquinhas */
+.mesa{position:relative}
+.tampo{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,56px) clamp(20px,3vw,40px)}
+.peca{display:flex;flex-direction:column}
+.peca .foto{aspect-ratio:3/4;overflow:hidden;background:#d8d4ce}
+.peca .foto img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.peca:hover .foto img{transform:scale(1.035)}
+.plaq{position:relative;align-self:center;width:84%;margin-top:-44px;background:var(--gesso2);border:1px solid var(--linha);padding:26px 22px 20px;text-align:center}
+.plaq::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:12px;background:linear-gradient(#cfc9bf,#e3ded6);border-bottom:1px solid var(--linha)}
+.plaq .n{font:500 .66rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;opacity:.55}
+.plaq h3{font:400 1.55rem/1.08 var(--serif);margin:10px 0 6px;letter-spacing:-.01em}
+.plaq p{font-size:.9rem;opacity:.75;line-height:1.45}
+.plaq a{display:inline-block;margin-top:14px;font:500 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.plaq a:hover{color:var(--bordo)}
+.peca:nth-child(3n+2){margin-top:clamp(0px,6vw,90px)}
+.fio-pinus{height:10px;background:var(--pinus);margin-top:clamp(48px,6vw,80px);opacity:.75}
+.nota{margin-top:22px;font-size:.92rem;opacity:.7}
+
+/* embrulho */
+.embrulho{background:var(--tinta);color:var(--gesso);display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0}
+.embrulho .img{min-height:640px;overflow:hidden}
+.embrulho .img img{width:100%;height:100%;object-fit:cover}
+.embrulho .txt{padding:clamp(56px,8vw,120px) var(--pad);display:flex;flex-direction:column;justify-content:center}
+.embrulho h2{font:200 clamp(2.6rem,5.4vw,5rem)/.92 var(--serif);letter-spacing:-.03em}
+.embrulho h2 span{display:block}
+.embrulho h2 span:nth-child(2){padding-left:1.1em}
+.lista{list-style:none;margin-top:44px;border-top:1px solid rgba(232,229,224,.2)}
+.lista li{display:grid;grid-template-columns:56px 1fr;padding:18px 0;border-bottom:1px solid rgba(232,229,224,.2)}
+.lista li b{font:400 1rem/1.6 var(--serif);color:#c98a93}
+.embrulho .txt>p{margin-top:28px;max-width:38ch;opacity:.8}
+
+/* a casa */
+.casa{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,72px);align-items:center}
+.casa .img{aspect-ratio:4/3;overflow:hidden}
+.casa .img img{width:100%;height:100%;object-fit:cover}
+.casa h2{font:300 clamp(2.4rem,5vw,4.4rem)/.92 var(--serif);letter-spacing:-.03em}
+.casa p{margin-top:22px;max-width:36ch}
+.placa{margin-top:36px;background:var(--gesso2);border:1px solid var(--linha);position:relative;padding:30px 26px 24px;max-width:380px}
+.placa::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:12px;background:linear-gradient(#cfc9bf,#e3ded6);border-bottom:1px solid var(--linha)}
+.placa b{display:block;font:500 1.15rem/1.3 var(--sans)}
+.placa span{display:block;margin-top:6px;opacity:.75;font-size:.95rem}
+.placa a{display:inline-block;margin-top:16px;font:500 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+
+/* pedido */
+.pedido{background:var(--gesso2);border-top:1px solid var(--linha);text-align:center}
+.pedido .empilha{font-size:clamp(3rem,9vw,8rem);display:inline-block;text-align:left}
+.pedido p{margin:34px auto 30px;max-width:42ch}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:28px var(--pad);border-top:1px solid var(--linha);font-size:.85rem}
+footer span{opacity:.65}
+
+/* movimento */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+.empilha.anima span{opacity:0;transform:translateY(.25em);animation:sobe 1s cubic-bezier(.2,.7,.2,1) forwards}
+.empilha.anima span:nth-child(2){animation-delay:.14s}
+.empilha.anima span:nth-child(3){animation-delay:.28s}
+.empilha.anima span:nth-child(4){animation-delay:.42s}
+@keyframes sobe{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .rv,.empilha.anima span{opacity:1;transform:none;transition:none;animation:none}
+ .peca .foto img{transition:none}
+}
+
+@media (max-width:900px){
+ .hero{grid-template-columns:1fr;height:auto}
+ .hero-img{order:-1;aspect-ratio:4/3}
+ .hero-txt{gap:32px}
+ .cab{grid-template-columns:1fr}
+ .cab p{justify-self:start}
+ .tampo{grid-template-columns:1fr 1fr}
+ .peca:nth-child(3n+2){margin-top:0}
+ .peca:nth-child(2n){margin-top:48px}
+ .embrulho,.casa{grid-template-columns:1fr}
+ .embrulho .img{min-height:0;aspect-ratio:4/5}
+ header nav a.sec{display:none}
+}
+@media (max-width:560px){
+ .tampo{grid-template-columns:1fr}
+ .peca:nth-child(2n){margin-top:0}
+ .plaq{width:88%}
+ .wm{letter-spacing:.28em;font-size:.7rem}
+ .btn{padding:13px 16px}
+ .selo{display:none}
+ .hero-img img{object-position:78% 50%}
+ .pedido .empilha{font-size:3.1rem;line-height:.95}
+ .pedido .empilha .l2{padding-left:.4em}
+}
+</style>
+</head>
+<body>
+<header>
+ <a class="wm" href="#">Dani Guilhermino</a>
+ <nav>
+  <a class="cap sec" href="#mesa">A mesa</a>
+  <a class="cap sec" href="#casa">A casa</a>
+  <a class="btn" href="https://wa.me/5519971710090?text=Oi%2C%20Dani!%20Vim%20pelo%20site%20e%20queria%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Encomendar</a>
+ </nav>
+</header>
+
+<main>
+<div class="hero">
+ <div class="hero-txt">
+  <p class="cap">Confeitaria · Chácara Girassol · Americana</p>
+  <h1 class="empilha anima"><span>Bonito</span><span class="l2">de dar,</span><span class="l3">bom de</span><span class="l4">comer.</span></h1>
+  <div>
+   <p>Bolos decorados, panetones e doces que já saem embrulhados para presente.</p>
+   <div class="hero-ft" style="margin-top:28px">
+    <a class="btn" href="https://wa.me/5519971710090?text=Oi%2C%20Dani!%20Vim%20pelo%20site%20e%20queria%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+    <a class="cap" href="#mesa" style="text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px">Ver a mesa</a>
+   </div>
+  </div>
+ </div>
+ <div class="hero-img">
+  <img src="img/hero.jpg" alt="Bolo bordô com faixa dourada e flores secas sobre a mesa de pinus da loja" fetchpriority="high">
+  <div class="selo"><b>Bolo bordô</b><small>faixa dourada e flores secas por cima</small></div>
+ </div>
+</div>
+
+<section id="mesa" class="mesa">
+ <div class="cab rv">
+  <h2>Tudo o que está <em>na mesa</em></h2>
+  <p>Na loja, cada doce tem a sua plaquinha. Aqui também. Escolha e peça direto pelo WhatsApp, com a mensagem já escrita.</p>
+ </div>
+ <div class="tampo">
+  <article class="peca rv">
+   <div class="foto"><img src="img/bolo.jpg" alt="Bolo bordô decorado com flores secas" loading="lazy"></div>
+   <div class="plaq"><span class="n">01 · bolos</span><h3>Bolo decorado</h3><p>Cobertura bordô, faixa dourada e flores secas por cima.</p><a href="https://wa.me/5519971710090?text=Oi%2C%20Dani!%20Queria%20encomendar%20um%20bolo%20decorado%20como%20o%20bord%C3%B4%20com%20flores%20secas." target="_blank" rel="noopener">Pedir este</a></div>
+  </article>
+  <article class="peca rv">
+   <div class="foto"><img src="img/panetone.jpg" alt="Mini panetone com cobertura de chocolate branco ao lado do saquinho de linho" loading="lazy"></div>
+   <div class="plaq"><span class="n">02 · natal</span><h3>Mini panetone</h3><p>Com cobertura de chocolate branco, no saquinho de linho.</p><a href="https://wa.me/5519971710090?text=Oi%2C%20Dani!%20Queria%20saber%20do%20mini%20panetone%20com%20chocolate%20branco." target="_blank" rel="noopener">Pedir este</a></div>
+  </article>
+  <article class="peca rv">
+   <div class="foto"><img src="img/fatia.jpg" alt="Panetone cortado mostrando o recheio cremoso" loading="lazy"></div>
+   <div class="plaq"><span class="n">03 · natal</span><h3>Panetone recheado</h3><p>Massa com gotas de chocolate e muito recheio cremoso.</p><a href="https://wa.me/5519971710090?text=Oi%2C%20Dani!%20Queria%20saber%20do%20panetone%20recheado." target="_blank" rel="noopener">Pedir este</a></div>
+  </article>
+  <article class="peca rv">
+   <div class="foto"><img src="img/pote.jpg" alt="Pote de vidro com tampa dourada cheio de docinhos" loading="lazy"></div>
+   <div class="plaq"><span class="n">04 · presente</span><h3>Pote de docinhos</h3><p>Vidro com tampa dourada, fita e cartão. Pronto para dar.</p><a href="https://wa.me/5519971710090?text=Oi%2C%20Dani!%20Queria%20saber%20do%20pote%20de%20docinhos%20para%20presente." target="_blank" rel="noopener">Pedir este</a></div>
+  </article>
+  <article class="peca rv">
+   <div class="foto"><img src="img/chocolate.jpg" alt="Bolo de chocolate com granulado servido no papel-alumínio" loading="lazy" style="object-position:50% 60%"></div>
+   <div class="plaq"><span class="n">05 · chocolate</span><h3>Bolo de chocolate no alumínio</h3><p>Molhadinho, com granulado, para abrir na mesa.</p><a href="https://wa.me/5519971710090?text=Oi%2C%20Dani!%20Queria%20saber%20do%20bolo%20de%20chocolate%20no%20alum%C3%ADnio." target="_blank" rel="noopener">Pedir este</a></div>
+  </article>
+  <article class="peca rv">
+   <div class="foto"><img src="img/merengue.jpg" alt="Sobremesa coberta de merengue maçaricado em prato de cerâmica" loading="lazy"></div>
+   <div class="plaq"><span class="n">06 · sobremesa</span><h3>Merengue maçaricado</h3><p>Sobremesa coberta por um redemoinho de merengue tostado.</p><a href="https://wa.me/5519971710090?text=Oi%2C%20Dani!%20Queria%20saber%20da%20sobremesa%20com%20merengue%20ma%C3%A7aricado." target="_blank" rel="noopener">Pedir este</a></div>
+  </article>
+ </div>
+ <div class="fio-pinus"></div>
+ <p class="nota">Os valores e o que tem disponível na semana a gente passa na conversa.</p>
+</section>
+
+<div class="embrulho">
+ <div class="img rv"><img src="img/embrulho.jpg" alt="Saquinho de linho com rodela de laranja seca, anis-estrelado e bilhete" loading="lazy"></div>
+ <div class="txt">
+  <p class="cap" style="opacity:.6">O embrulho</p>
+  <h2 style="margin-top:22px"><span>Já sai</span><span>de presente.</span></h2>
+  <ul class="lista">
+   <li><b>i</b><span>Saquinho de linho cru, amarrado com fita.</span></li>
+   <li><b>ii</b><span>Rodela de laranja seca e anis-estrelado.</span></li>
+   <li><b>iii</b><span>Um bilhete com o nome da casa.</span></li>
+  </ul>
+  <p>É só escrever o nome de quem vai ganhar.</p>
+ </div>
+</div>
+
+<section id="casa">
+ <div class="casa">
+  <div class="img rv"><img src="img/loja.jpg" alt="Interior da loja com paredes de gesso, flores secas, lustre de galhos e mesa de pinus" loading="lazy"></div>
+  <div class="rv">
+   <p class="cap">A casa</p>
+   <h2 style="margin-top:18px">Gesso, galhos e flores secas.</h2>
+   <p>Prateleiras iluminadas, a mesa de pinus cheia de caixas com laço e o balcão de doces. Dá para passar, escolher com calma e sair com o presente pronto.</p>
+   <div class="placa">
+    <b>Rua Fortunato Faraone, 1403</b>
+    <span>Chácara Girassol · Americana-SP</span>
+    <span>(19) 97171-0090</span>
+    <a href="https://www.google.com/maps/search/?api=1&query=R.%20Fortunato%20Faraone%2C%201403%20-%20Ch%C3%A1cara%20Girassol%2C%20Americana" target="_blank" rel="noopener">Como chegar</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="pedido">
+ <h2 class="empilha rv"><span>Tem</span><span class="l2">encomenda</span><span class="l3">em mente?</span></h2>
+ <p class="rv">Conta o que você quer e para quando. A Dani responde pelo WhatsApp.</p>
+ <a class="btn rv" href="https://wa.me/5519971710090?text=Oi%2C%20Dani!%20Vim%20pelo%20site%20e%20queria%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</section>
+</main>
+
+<footer>
+ <a class="wm" href="https://instagram.com/daniguilhermino.confeitaria" target="_blank" rel="noopener">@daniguilhermino.confeitaria</a>
+ <span>Dani Guilhermino Confeitaria · Americana-SP</span>
+</footer>
+
+<script>
+(function(){
+ var els=document.querySelectorAll('.rv');
+ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('on')});return}
+ var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+ els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
